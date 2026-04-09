@@ -139,7 +139,7 @@ public class RescueBot {
         List<Scenario> scenarioList = null;
 
         // Set default welcome screen and default logfile
-        String welcomeFile = "welcome.ascii";
+        String welcomeFile = "frame_doc/welcome.ascii";
         String defaultLogFile = "rescuebot.log";
 
         // Process command line options
