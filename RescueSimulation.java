@@ -1,3 +1,7 @@
+import core.RescueBot;
+import model.*;
+import model.Character;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
@@ -95,7 +99,7 @@ public class RescueSimulation {
     /**
      * Method for importing scenarios from file and throw exceptions in different conditions
      * @param sFile : file name of scenarios file
-     * @return List<Scenario> : list of scenarios that have been imported
+     * @return List<model.Scenario> : list of scenarios that have been imported
      */
     public List<Scenario> importScenarios(String sFile) {
         List<Scenario> scenarioList = new ArrayList<>();
@@ -231,7 +235,7 @@ public class RescueSimulation {
     /**
      * Method for generating random scenarios
      * @param numScenarios : number of random scenarios to generate
-     * @return List<Scenario> : list of randomly generated scenarios
+     * @return List<model.Scenario> : list of randomly generated scenarios
      */
     public List<Scenario> generateRandomScenarios(int numScenarios) {
         List<Scenario> scenarioList = new ArrayList<>();

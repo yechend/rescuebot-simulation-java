@@ -1,6 +1,11 @@
+import core.RescueSorting;
+import model.Animal;
+import model.Character;
+import model.Human;
+import model.Location;
+
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Collections;
 import java.text.DecimalFormat;
 
 /**

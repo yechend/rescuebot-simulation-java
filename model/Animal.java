@@ -1,11 +1,13 @@
+package model;
+
 /**
  * COMP90041, Sem1, 2023: Final Project
  * @author : Yechen Deng
  * student id : 647915
  * student email : yechend@student.unimelb.edu.au
- * A class representing animal characters in each location, which is a child class of Character
+ * A class representing animal characters in each location, which is a child class of model.Character
  */
-public class Animal extends Character{
+public class Animal extends Character {
     private String species;
     private String isPet;
     protected String characType = "animal";

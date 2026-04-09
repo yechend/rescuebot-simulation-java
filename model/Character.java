@@ -1,3 +1,5 @@
+package model;
+
 /**
  * COMP90041, Sem1, 2023: Final Project
  * @author : Yechen Deng
@@ -89,7 +91,7 @@ public class Character {
      * @return s : display the description
      */
     public String toString() {
-        String s = "Character class - not shown in the program operation";
+        String s = "model.Character class - not shown in the program operation";
         return s;
     }
 }

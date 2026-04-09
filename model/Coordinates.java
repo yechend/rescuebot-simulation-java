@@ -1,3 +1,5 @@
+package model;
+
 /**
  * COMP90041, Sem1, 2023: Final Project
  * @author : Yechen Deng

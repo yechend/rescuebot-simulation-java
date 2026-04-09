@@ -1,3 +1,8 @@
+package core;
+
+import model.*;
+import model.Character;
+
 import java.io.File;
 import java.io.BufferedReader;
 import java.io.FileNotFoundException;
@@ -12,7 +17,7 @@ import java.util.Random;
  * @author : Yechen Deng
  * student id : 647915
  * student email : yechend@student.unimelb.edu.au
- * The main class RescueBot for the program
+ * The main class core.RescueBot for the program
  */
 public class RescueBot {
     private static String scenariosFile = null;
@@ -24,14 +29,14 @@ public class RescueBot {
     private static boolean isConsent = false;
 
     /**
-     * Decides under each scenario, characters on which location should be saved by deploying RescueBot
+     * Decides under each scenario, characters on which location should be saved by deploying core.RescueBot
      * @param Scenario scenario : the ethical dilemma involved in natural disaster scenarios
-     * @return Decision: to which location should RescueBot be deployed under the decision algorithm
+     * @return Decision: to which location should core.RescueBot be deployed under the decision algorithm
      */
     public static Location decide(Scenario scenario) {
         /* Use default score values for specific character attributes for each location under each scenario
-        The location with the highest score will be chosen to deploy RescueBot to save them
-        One assumption is the capacity of RescueBot in terms of saving characters is sufficiently large
+        The location with the highest score will be chosen to deploy core.RescueBot to save them
+        One assumption is the capacity of core.RescueBot in terms of saving characters is sufficiently large
         The following 7 characteristics are considered in this decision algorithm
          */
 
@@ -260,8 +265,8 @@ public class RescueBot {
 
     // Method to display the help documentation
     private static void displayHelp() {
-        System.out.println("RescueBot - COMP90041 - Final Project\n");
-        System.out.println("Usage: java RescueBot [arguments]\n");
+        System.out.println("core.RescueBot - COMP90041 - Final Project\n");
+        System.out.println("Usage: java core.RescueBot [arguments]\n");
         System.out.println("Arguments:");
         System.out.println("-s or --scenarios\tOptional: path to scenario file");
         System.out.println("-h or --help\t\tOptional: Print Help (this message) and exit");
@@ -328,7 +333,7 @@ public class RescueBot {
 
             // Handle user-input of chosen location
             do {
-                System.out.print("To which location should RescueBot be deployed?\n> ");
+                System.out.print("To which location should core.RescueBot be deployed?\n> ");
                 userInput = scanner.nextLine();
                 // Ensure the input is an integer within the range
                 try {

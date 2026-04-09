@@ -5,6 +5,10 @@ import java.nio.file.Paths;
 import java.nio.file.Files;
 import java.io.FileWriter;
 import java.io.IOException;
+import model.Animal;
+import model.Character;
+import model.Human;
+import model.Location;
 
 /**
  * COMP90041, Sem1, 2023: Final Project

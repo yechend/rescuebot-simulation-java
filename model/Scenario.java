@@ -1,3 +1,7 @@
+package model;
+
+import model.Location;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -37,7 +41,7 @@ public class Scenario {
     }
 
     /**
-     * Constructs a Scenario object with the specified number of locations and characters.
+     * Constructs a model.Scenario object with the specified number of locations and characters.
      * @param descriptor : description of this scenario (natural disasters)
      */
     public Scenario(String descriptor) {
@@ -58,7 +62,7 @@ public class Scenario {
      */
     public void presentScenario() {
         System.out.println("======================================");
-        System.out.println("# Scenario: " + this.descriptor);
+        System.out.println("# model.Scenario: " + this.descriptor);
         System.out.println("======================================");
 
         for (int i = 0; i < this.locationList.size(); i++) {

@@ -1,3 +1,8 @@
+package model;
+
+import model.Character;
+import model.Coordinates;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -54,7 +59,7 @@ public class Location {
     }
 
     /**
-     * Constructor for the Location object with the given coordinates, list of characters, and circumstance
+     * Constructor for the model.Location object with the given coordinates, list of characters, and circumstance
      * @param coordinates : the coordinates in latitude and longitude
      * @param circumstance : the circumstance whether it's legal or trespassing
      */
@@ -68,7 +73,7 @@ public class Location {
      * Method to display required information of a location including coordinates, trespassing status, and characters
      */
     public void presentLocation() {
-        System.out.println("Location: " + this.coordinates.toString());
+        System.out.println("model.Location: " + this.coordinates.toString());
         System.out.print("Trespassing: ");
 
         if(circumstance.equals("trespassing")) System.out.println("yes");

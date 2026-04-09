@@ -1,3 +1,5 @@
+package core;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Collections;
@@ -48,7 +50,7 @@ public class RescueSorting {
     }
 
     /**
-     * Constructor for RescueSorting class
+     * Constructor for core.RescueSorting class
      * @param characStringList : list of characters
      * @param characSurvivedList : list of survived characters
      * @param characTotalList : list of total characters
