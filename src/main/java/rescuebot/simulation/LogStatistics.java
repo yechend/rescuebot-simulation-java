@@ -13,10 +13,7 @@ import model.Human;
 import model.Location;
 
 /**
- * COMP90041, Sem1, 2023: Final Project
  * @author : Yechen Deng
- * student id : 647915
- * student email : yechend@student.unimelb.edu.au
  * A class handling the log files
  */
 public class LogStatistics implements Statistics {

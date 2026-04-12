@@ -1,16 +1,10 @@
 package model;
 
-import model.Character;
-import model.Coordinates;
-
 import java.util.ArrayList;
 import java.util.List;
 
 /**
- * COMP90041, Sem1, 2023: Final Project
  * @author : Yechen Deng
- * student id : 647915
- * student email : yechend@student.unimelb.edu.au
  * A class representing locations with latitude and longitude coordinates, and circumstance
  */
 public class Location {

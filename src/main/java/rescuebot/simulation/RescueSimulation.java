@@ -13,10 +13,7 @@ import java.io.FileReader;
 import java.io.IOException;
 
 /**
- * COMP90041, Sem1, 2023: Final Project
  * @author : Yechen Deng
- * student id : 647915
- * student email : yechend@student.unimelb.edu.au
  * A Class for handling the simulation, random scenarios
  */
 public class RescueSimulation {

@@ -13,10 +13,7 @@ import java.util.List;
 import java.text.DecimalFormat;
 
 /**
- * COMP90041, Sem1, 2023: Final Project
  * @author : Yechen Deng
- * student id : 647915
- * student email : yechend@student.unimelb.edu.au
  * A class processing the audit
  */
 public class RescueAudit {

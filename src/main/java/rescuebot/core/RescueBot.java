@@ -1,22 +1,27 @@
 package core;
 
-import model.*;
+import exception.InvalidInputException;
+import model.Animal;
 import model.Character;
+import model.Human;
+import model.Location;
+import model.Scenario;
+import simulation.LogStatistics;
+import simulation.RescueAudit;
+import simulation.RescueSimulation;
+import simulation.RescueStatistics;
 
-import java.io.File;
 import java.io.BufferedReader;
+import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;
-import java.util.Scanner;
 import java.util.List;
 import java.util.Random;
+import java.util.Scanner;
 
 /**
- * COMP90041, Sem1, 2023: Final Project
  * @author : Yechen Deng
- * student id : 647915
- * student email : yechend@student.unimelb.edu.au
  * The main class core.RescueBot for the program
  */
 public class RescueBot {
@@ -30,7 +35,7 @@ public class RescueBot {
 
     /**
      * Decides under each scenario, characters on which location should be saved by deploying core.RescueBot
-     * @param Scenario scenario : the ethical dilemma involved in natural disaster scenarios
+     * @param scenario scenario : the ethical dilemma involved in natural disaster scenarios
      * @return Decision: to which location should core.RescueBot be deployed under the decision algorithm
      */
     public static Location decide(Scenario scenario) {

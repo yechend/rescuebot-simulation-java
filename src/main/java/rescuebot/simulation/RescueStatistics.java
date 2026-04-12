@@ -11,10 +11,7 @@ import java.util.List;
 import java.text.DecimalFormat;
 
 /**
- * COMP90041, Sem1, 2023: Final Project
  * @author : Yechen Deng
- * student id : 647915
- * student email: yechend@student.unimelb.edu.au
  * This class is used to keep track of the saved statistics, that can be displayed on screen
  */
 public class RescueStatistics implements Statistics {

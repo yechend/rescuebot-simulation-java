@@ -1,10 +1,7 @@
 package model;
 
 /**
- * COMP90041, Sem1, 2023: Final Project
  * @author : Yechen Deng
- * student id : 647915
- * student email : yechend@student.unimelb.edu.au
  * A class representing human character in each location, which is a child class of model.Character
  */
 public class Human extends Character {
