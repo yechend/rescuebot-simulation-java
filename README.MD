@@ -4,7 +4,7 @@ A modular Java-based simulation system that models ethical decision-making in re
 
 ---
 
-## 📐 System Architecture
+## System Architecture
 
 <p align="center">
   <img src="docs/architecture.png" width="700"/>
@@ -23,7 +23,7 @@ A modular Java-based simulation system that models ethical decision-making in re
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 src/main/java/rescuebot/
@@ -54,7 +54,7 @@ src/main/java/rescuebot/
 ```
 ---
 
-## 🧠 Core Functionality
+## Core Functionality
 
 ### Ethical Decision Engine
 - Evaluates scenarios involving multiple characters and locations
@@ -76,15 +76,7 @@ src/main/java/rescuebot/
 
 ---
 
-## ⚙️ Tech Stack
-
-- Java  
-- Object-Oriented Design (OOD)  
-- Modular architecture  
-
----
-
-## 🚀 How to Run
+## How to Run
 
 ```bash
 # Compile
@@ -94,6 +86,6 @@ javac -d out $(find src/main/java -name "*.java")
 java -cp out rescuebot.core.RescueBot
 ```
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License.  
